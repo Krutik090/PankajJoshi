@@ -416,3 +416,19 @@ async function initMap() {
 }
 
 initMap();
+
+// --- Initialization ---
+document.addEventListener('DOMContentLoaded', () => {
+    // Set Current Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Initialize Language (Default Gujarati)
+    changeLanguage('gu');
+});
